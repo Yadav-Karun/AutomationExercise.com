@@ -1,0 +1,14 @@
+[
+	{
+	"webURL": "https://www.automationexercise.com/login",
+	"emailID": "karunyadav@gmail.com",
+	"password": "Karunyadav21011997",
+	"cardName" : "Karun Yadav",
+	"cardNumber" : "9876543210",
+	"cvc" : "123",
+	"expiryMonth" : "01",
+	"expiryYear" : "2025",
+	"expectedMessage" : "Congratulations! Your order has been confirmed!",
+	"addToCart": ["Rose Pink Embroidered Maxi Dress", "Beautiful Peacock Blue Cotton Linen Saree", "Winter Top"]
+	}
+]
